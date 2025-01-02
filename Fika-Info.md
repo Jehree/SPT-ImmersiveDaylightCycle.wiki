@@ -1,0 +1,6 @@
+- Only 1 raid at a time will be allowed to actually advance the time. This means that any raid started while another is running already will result in that raid being ignored when it comes to time advancement. If you'd like a more perfectly synced open world-esque time mod that will work well with many simultaneous raids, look into the One Time Zone mod
+    - A second simultaneous raid will still work fine and will start at the proper time, but it will not advance or reset the time.
+- If the host crashes, the raid session will not be properly cleared as it normally would be on raid end. This SHOULD be automatically remedied either upon the next raid start of a new raid, or if the host of the crashed raid re-logs into the server. However, if needed, both the "idc_status" and "idc_clear" commands can be used in the in-game console via "~" if needed for any reason. If you actually DO need to use these commands, please let me know.
+- Time resetting will only occur if ALL players in the raid die or disconnect (also according to the config, of course)
+    - this does not include any non-host who crashed or alt-f4'd during the raid
+    - this does not include any dedicated clients
